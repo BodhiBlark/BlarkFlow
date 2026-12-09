@@ -1,0 +1,12 @@
+# conta e cookies: nunca subir
+cookies.txt
+*cookies*.txt
+
+# criados pelo programa
+downloads/
+ferramentas/
+temp/
+cache/
+
+# gerado pelo gerar-exe.bat
+*.exe

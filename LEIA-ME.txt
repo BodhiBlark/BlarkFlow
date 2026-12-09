@@ -1,0 +1,83 @@
+﻿BLARKFLOW: GUIA RÁPIDO
+======================
+
+Programa para baixar vídeos e músicas por link, no Windows.
+
+
+1. PRIMEIRO USO
+---------------
+1. Coloque o BlarkFlow.bat em uma pasta só para ele (por exemplo Documentos\BlarkFlow).
+2. Dê duplo clique. Na primeira vez ele baixa as ferramentas sozinho; espere terminar (precisa de internet).
+3. Cole o link, escolha o formato e clique em Baixar.
+4. Os arquivos ficam na pasta downloads, ao lado do programa.
+
+A janela preta que abre junto precisa ficar aberta.
+
+
+2. PRECISO DE LOGIN?
+--------------------
+- Vídeos públicos (YouTube, Pinterest, muitos do Facebook e do X): não. Deixe Ajustes > Login em Sem login.
+- Vídeos sensíveis do X, Instagram e Facebook privado: sim. Esses sites só liberam o vídeo para quem está logado.
+
+Use a sua própria conta. Não peça emprestado o login, o cookies.txt ou a senha de outra pessoa.
+
+
+3. COMO FAZER O LOGIN, DE ACORDO COM O SEU NAVEGADOR
+----------------------------------------------------
+
+
+Firefox (o mais fácil)
+1. Entre na sua conta no site (X, Instagram ou Facebook), pelo Firefox.
+2. Feche o Firefox.
+3. No BlarkFlow, vá em Ajustes > Login > Cookies do Firefox.
+4. Volte para Baixar e baixe.
+
+Funciona também com o Firefox instalado pela Microsoft Store.
+
+
+Edge, Chrome, Brave, Opera e outros
+O programa não consegue ler os cookies desses navegadores (aparece o erro "Failed to decrypt with DPAPI"). Use o cookies.txt:
+
+1. No navegador, instale a extensão Get cookies.txt LOCALLY (procure pelo nome na loja de extensões do navegador; no Edge também dá para instalar pela loja do Chrome).
+2. Entre na sua conta no site e deixe a página dele aberta.
+3. Clique na extensão e exporte os cookies só do site atual, no formato Netscape se perguntar.
+4. Salve o arquivo com o nome exato cookies.txt na mesma pasta do BlarkFlow.bat.
+5. No BlarkFlow, vá em Ajustes > Login > Arquivo cookies.txt.
+6. Volte para Baixar e baixe.
+
+O nome precisa ser exatamente cookies.txt. Cuidado com cookies (1).txt e cookies.txt.txt.
+
+Se o download voltar a falhar depois de um tempo, exporte o arquivo de novo: o login expira.
+
+
+4. VÍDEO SENSÍVEL NO X
+----------------------
+Além do login, a sua conta precisa permitir esse tipo de vídeo:
+1. No X, abra Configurações e privacidade > Privacidade e segurança > O que você vê.
+2. Ative Mostrar mídia que possa conter conteúdo sensível.
+3. Se o X pedir, confirme a idade.
+
+Sem isso, o X esconde o vídeo mesmo com o login.
+
+
+5. CUIDADOS
+-----------
+- O cookies.txt é o seu login: nunca envie para ninguém nem suba no GitHub.
+- Prefira uma conta secundária para os downloads. O X ou o Instagram podem estranhar acessos automáticos.
+- Baixe só o que você tem permissão para guardar.
+
+
+6. PROBLEMAS COMUNS
+-------------------
+- No video could be found in this tweet
+    -> O post não tem vídeo, ou ele é sensível: faça o login (seções 3 e 4)
+- Failed to decrypt with DPAPI
+    -> Você escolheu Edge ou Chrome: use o Firefox ou o cookies.txt
+- Não encontrei o perfil do Firefox
+    -> Abra o Firefox, entre nas contas, feche e tente de novo
+- Um site parou de funcionar
+    -> Ajustes > Atualizar yt-dlp
+- A preparação falhou
+    -> Confira a internet e clique em Baixar de novo
+
+Se nada resolver, copie a linha que começa com ERROR na caixa Mensagens.
